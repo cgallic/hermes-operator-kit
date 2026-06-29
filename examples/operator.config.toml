@@ -1,0 +1,29 @@
+[workspace]
+timezone = "UTC"
+report_hour_utc = 13
+skill_roots = ["skills"]
+
+[business]
+name = "Example Co"
+primary_site = "example.com"
+
+[notifications]
+discord_webhook_env = "DISCORD_WEBHOOK_URL"
+
+[guardrails]
+max_auto_actions_per_day = 0
+traffic_drop_alert_pct = 25
+lead_drop_alert_pct = 25
+ad_pause_roas_below = 1.0
+ad_scale_roas_above = 3.0
+auto_execute_ad_changes = false
+
+[[sources]]
+name = "sample"
+type = "json_file"
+path = "inputs/sample-signals.json"
+required = false
+timeout_seconds = 30
+
+[brain]
+db_path = "brain/events.db"
