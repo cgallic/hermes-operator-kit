@@ -160,3 +160,8 @@ deploy/crontab.sample
 deploy/hermes-kit-daily.service
 deploy/hermes-kit-daily.timer
 ```
+
+
+---
+
+*Built and maintained by [Connor Gallic](https://pr.linkedin.com/in/cgallic) — connect on LinkedIn.*
